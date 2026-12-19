@@ -1,0 +1,5 @@
+{
+  "name": "oled-black",
+  "owner": { "name": "oled-black" },
+  "plugins": [{ "name": "oled-black", "source": "./" }]
+}
